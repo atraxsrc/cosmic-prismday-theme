@@ -174,6 +174,15 @@ selections carry it with snow-white text on top.
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Prism-Day.zip](https://github.com/atraxsrc/cosmic-prismday-theme/releases/latest/download/Prism-Day.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Prism Day to the Light themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 This is a **Light** theme, so it goes in COSMIC's Light slot:
 
 Settings → Desktop → Appearance → **Light** → **Import** → `cosmic/PrismDay.ron`
